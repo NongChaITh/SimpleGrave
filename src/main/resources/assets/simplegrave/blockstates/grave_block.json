@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "simplegrave:block/grave_block"
+    }
+  }
+}

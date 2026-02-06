@@ -1,0 +1,15 @@
+{
+  "item.simplegrave.obituary": "ใบมรณบัตร",
+  "item.simplegrave.obituary_of": "ใบมรณบัตรของ %s",
+  "block.simplegrave.grave_block": "หลุมศพ",
+  "creativetab.simplegrave_tab": "Simple Grave Mod",
+
+  "gui.simplegrave.obituary.title": "ข้อมูลการเสียชีวิต",
+  "gui.simplegrave.label.name": "ชื่อ: %s",
+  "gui.simplegrave.label.dimension": "มิติ: %s",
+  "gui.simplegrave.label.date": "วันที่: %s",
+  "gui.simplegrave.label.location": "พิกัด: %s",
+  "gui.simplegrave.title.items": "รายการของที่ตก (%s/%s)",
+  "gui.simplegrave.button.next": "ถัดไป >",
+  "gui.simplegrave.button.back": "< กลับ"
+}

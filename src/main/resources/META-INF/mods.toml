@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+issueTrackerURL="http://my.issue.tracker/"
+
+[[mods]]
+modId="simplegrave"
+version="${mod_version}"
+displayName="Simple Grave"
+displayURL="http://my.site/"
+logoFile="logo.png"
+credits="Created using Forge"
+authors="DevDroggy"
+description='''
+A simple grave mod that saves your items when you die.
+'''
+
+[[dependencies.simplegrave]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.simplegrave]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

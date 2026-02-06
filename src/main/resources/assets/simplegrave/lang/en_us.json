@@ -1,0 +1,15 @@
+{
+  "item.simplegrave.obituary": "Obituary",
+  "item.simplegrave.obituary_of": "Obituary of %s",
+  "block.simplegrave.grave_block": "Grave",
+  "creativetab.simplegrave_tab": "Simple Grave Mod",
+
+  "gui.simplegrave.obituary.title": "Obituary",
+  "gui.simplegrave.label.name": "Name: %s",
+  "gui.simplegrave.label.dimension": "Dimension: %s",
+  "gui.simplegrave.label.date": "Date: %s",
+  "gui.simplegrave.label.location": "Location: %s",
+  "gui.simplegrave.title.items": "Death Items (%s/%s)",
+  "gui.simplegrave.button.next": "Next >",
+  "gui.simplegrave.button.back": "< Back"
+}
